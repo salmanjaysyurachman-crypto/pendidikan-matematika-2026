@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anggota — Pendidikan Matematika 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="index.html">
+      <span class="mark">∑26</span>
+      <span>Pendidikan Matematika<small>Universitas Tidar · Angkatan 2026</small></span>
+    </a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="profil.html">Profil</a></li>
+        <li><a href="anggota.html">Anggota</a></li>
+        <li><a href="galeri.html">Galeri</a></li>
+      </ul>
+    </nav>
+    <button class="nav-toggle" aria-label="Buka menu"><span></span></button>
+  </div>
+</header>
+
+<div class="page-head wrap">
+  <div class="eyebrow">Kenali Kami</div>
+  <h1>Anggota Angkatan 2026</h1>
+  <p>Daftar mahasiswa Pendidikan Matematika angkatan 2026, termasuk pengurus angkatan.</p>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="member-toolbar">
+      <input type="text" id="memberSearch" placeholder="Cari nama atau NIM...">
+      <select id="memberFilter">
+        <option value="all">Semua</option>
+        <option value="Pengurus">Pengurus</option>
+        <option value="Mahasiswa">Mahasiswa</option>
+      </select>
+    </div>
+    <div class="member-count" id="memberCount"></div>
+    <div class="people-grid" id="memberGrid"></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap footer-inner">
+    <span>© 2026 Pendidikan Matematika — Universitas Tidar, Magelang.</span>
+    <span>Data anggota dapat diedit di <code>js/anggota-data.js</code>.</span>
+  </div>
+</footer>
+
+<script src="js/anggota-data.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
